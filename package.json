@@ -1,0 +1,20 @@
+{
+  "name": "neurafix",
+  "version": "1.0.0",
+  "description": "Autonomous Multi-Agent AI Software Engineering Platform",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:client\"",
+    "dev:api": "cd api && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "npm run build:api && npm run build:client",
+    "build:api": "cd api && npm run build",
+    "build:client": "cd client && npm run build",
+    "install:all": "npm install && cd api && npm install && cd ../client && npm install && cd ../cli && npm install",
+    "migrate": "echo 'Run migrations in Supabase dashboard: supabase/migrations/ (001-014 in order)'",
+    "lint": "cd api && npm run lint && cd ../client && npm run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

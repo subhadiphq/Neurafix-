@@ -1,0 +1,43 @@
+{
+  "name": "neurafix",
+  "version": "1.0.0",
+  "description": "NeuraFix CLI \u2014 Build full-stack apps with AI",
+  "main": "dist/index.js",
+  "bin": {
+    "neurafix": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.10",
+    "@types/node": "^20.14.0",
+    "@types/ws": "^8.5.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "keywords": [
+    "neurafix",
+    "ai",
+    "code-generation",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/neurafix/cli"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
